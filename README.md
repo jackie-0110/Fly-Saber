@@ -3,6 +3,7 @@
 
 *A fruit fly brain built from the real connectome plays a rhythm game through its own eyes, and you can rewire it while it plays*
 
+![2nd Place](https://img.shields.io/badge/⭐%202nd%20Place-SwampHacks-yellow)
 [![CI](https://github.com/jackie-0110/Fly-Saber/actions/workflows/ci.yml/badge.svg)](https://github.com/jackie-0110/Fly-Saber/actions/workflows/ci.yml)
 [![Live Demo](https://img.shields.io/badge/demo-flysaber.jackie--courtney.com-brightgreen.svg)](https://flysaber.jackie-courtney.com)
 ![Python Versions](https://img.shields.io/badge/python-3.11%20%7C%203.12-orange)
